@@ -195,13 +195,13 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Reliable boom truck rental services for electrical infrastructure projects, equipment transportation, lifting operations and specialized on-site handling.',
     scopePoints: [
-      'HINO trucks equipped with UNIC 330 and TADANO 290 hydraulic boom cranes',
+      'HINO truck equipped with TADANO 290 hydraulic boom crane',
       'Pole, transformer, and heavy electrical equipment lifting',
       'Safe on-site material handling and project transportation',
     ],
     image: '/images/service-boom-truck.jpg',
     imageAlt:
-      'HINO 500 truck equipped with a UNIC 330 boom crane for electrical infrastructure lifting operations',
+      'HINO 500 truck equipped with a TADANO 290 boom crane for electrical infrastructure lifting operations',
   },
 ];
 
