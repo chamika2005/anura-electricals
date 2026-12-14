@@ -195,7 +195,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Reliable boom truck rental services for electrical infrastructure projects, equipment transportation, lifting operations and specialized on-site handling.',
     scopePoints: [
-      'HINO truck equipped with UNIC 330 hydraulic boom crane',
+      'HINO trucks equipped with UNIC 330 and TADANO 290 hydraulic boom cranes',
       'Pole, transformer, and heavy electrical equipment lifting',
       'Safe on-site material handling and project transportation',
     ],
