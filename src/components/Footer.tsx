@@ -95,6 +95,15 @@ export function Footer() {
                   {COMPANY_INFO.phoneDisplay}
                 </a>
               </p>
+              <p>
+                <span className="text-white/60">Landline: </span>
+                <a
+                  href={COMPANY_INFO.landlineHref}
+                  className="font-semibold text-white transition-colors hover:text-[#F5D51B]"
+                >
+                  {COMPANY_INFO.landlineDisplay}
+                </a>
+              </p>
               <p className="text-white/75">
                 <span className="text-white/60">Registered No: </span>
                 {COMPANY_INFO.registrationNo}

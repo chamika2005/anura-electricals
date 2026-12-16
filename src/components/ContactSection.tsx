@@ -106,12 +106,18 @@ export function ContactSection() {
                     <dt className="text-xs font-semibold tracking-wider text-[#25272B]/60 uppercase">
                       Telephone
                     </dt>
-                    <dd className="mt-1">
+                    <dd className="mt-1 flex flex-col gap-1">
                       <a
                         href={COMPANY_INFO.phoneHref}
                         className="text-lg font-semibold text-[#790E28] transition-colors hover:text-[#57091C]"
                       >
                         {COMPANY_INFO.phoneDisplay}
+                      </a>
+                      <a
+                        href={COMPANY_INFO.landlineHref}
+                        className="text-base font-semibold text-[#790E28] transition-colors hover:text-[#57091C]"
+                      >
+                        {COMPANY_INFO.landlineDisplay} <span className="text-xs font-medium text-[#25272B]/60">(Landline)</span>
                       </a>
                     </dd>
                   </div>

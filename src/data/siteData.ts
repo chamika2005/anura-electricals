@@ -53,6 +53,8 @@ export const COMPANY_INFO = {
   addressLines: ['41/3, Marawanagoda,', 'Warallagama,', 'Sri Lanka.'],
   phoneDisplay: '076 809 5666',
   phoneHref: 'tel:+94768095666',
+  landlineDisplay: '081 246 3633',
+  landlineHref: 'tel:+94812463633',
   whatsappHref: 'https://wa.me/94768095666',
   registrationNo: '404',
   copyright: '© 2026 ANURA ELECTRICALS. ALL RIGHTS RESERVED.',
